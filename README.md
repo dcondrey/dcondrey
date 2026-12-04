@@ -95,7 +95,7 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
-_No recent public activity._
+- Opened PR in [trustoverip/egwg-reporting-tf-prototype-mcp](https://github.com/trustoverip/egwg-reporting-tf-prototype-mcp)
 <!-- ACTIVITY:END -->
 
 ### GitHub
