@@ -95,9 +95,11 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
+- Opened issue in [writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp)
+- Opened PR in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
+- Opened PR in [dcondrey/GreanTeaDawy](https://github.com/dcondrey/GreanTeaDawy)
 - Opened PR in [vidux/GreanTeaDawy](https://github.com/vidux/GreanTeaDawy)
 - Opened PR in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
-- Opened PR in [writerslogic/bluepencil](https://github.com/writerslogic/bluepencil)
 <!-- ACTIVITY:END -->
 
 ### GitHub
