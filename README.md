@@ -95,7 +95,7 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
-- Opened issue in [wsdm2027-cup/wsdm2027-cup.github.io](https://github.com/wsdm2027-cup/wsdm2027-cup.github.io)
+_No recent public activity._
 <!-- ACTIVITY:END -->
 
 ### GitHub
