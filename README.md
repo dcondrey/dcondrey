@@ -97,7 +97,6 @@ _No posts found._
 <!-- ACTIVITY:START -->
 - Released in [dcondrey/rule30](https://github.com/dcondrey/rule30)
 - Made [dcondrey/rule30](https://github.com/dcondrey/rule30) public
-- Opened PR in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
 <!-- ACTIVITY:END -->
 
 ### GitHub
