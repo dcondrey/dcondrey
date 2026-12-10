@@ -95,8 +95,8 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
-- Released in [dcondrey/rule30](https://github.com/dcondrey/rule30)
-- Made [dcondrey/rule30](https://github.com/dcondrey/rule30) public
+- Opened PR in [writerslogic/warm](https://github.com/writerslogic/warm)
+- Opened PR in [writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp)
 <!-- ACTIVITY:END -->
 
 ### GitHub
