@@ -95,8 +95,8 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
+- Opened PR in [trustoverip/egwg-reporting-tf-prototype-mcp](https://github.com/trustoverip/egwg-reporting-tf-prototype-mcp)
 - Opened PR in [writerslogic/warm](https://github.com/writerslogic/warm)
-- Opened PR in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
 <!-- ACTIVITY:END -->
 
 ### GitHub
