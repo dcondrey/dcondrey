@@ -95,8 +95,11 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
-- Opened PR in [writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp)
-- Opened PR in [trustoverip/egwg-reporting-tf-prototype-mcp](https://github.com/trustoverip/egwg-reporting-tf-prototype-mcp)
+- Released in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
+- Opened PR in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
+- Opened PR in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
+- Opened PR in [writerslogic/bluepencil](https://github.com/writerslogic/bluepencil)
+- Released in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
 <!-- ACTIVITY:END -->
 
 ### GitHub
