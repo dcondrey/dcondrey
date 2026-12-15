@@ -95,11 +95,11 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
-- Opened issue in [berkmancenter/keyring-wallet](https://github.com/berkmancenter/keyring-wallet)
-- Opened issue in [ic3software/vtafarm-api](https://github.com/ic3software/vtafarm-api)
-- Opened issue in [OpenVTC/verifiable-trust-infrastructure](https://github.com/OpenVTC/verifiable-trust-infrastructure)
 - Released in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
 - Opened PR in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
+- Opened PR in [writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp)
+- Opened PR in [writerslogic/bluepencil](https://github.com/writerslogic/bluepencil)
+- Opened issue in [OpenVTC/verifiable-trust-infrastructure](https://github.com/OpenVTC/verifiable-trust-infrastructure)
 <!-- ACTIVITY:END -->
 
 ### GitHub
