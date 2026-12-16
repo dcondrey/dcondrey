@@ -96,8 +96,10 @@ _No posts found._
 
 <!-- ACTIVITY:START -->
 - Released in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
-- Opened PR in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
-- Released in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
+- Opened PR in [writerslogic/ipfs-pinning](https://github.com/writerslogic/ipfs-pinning)
+- Opened PR in [writerslogic/homebrew-tap](https://github.com/writerslogic/homebrew-tap)
+- Opened PR in [writerslogic/awesome-mcp-servers](https://github.com/writerslogic/awesome-mcp-servers)
+- Opened PR in [writerslogic/holographic-memory.com](https://github.com/writerslogic/holographic-memory.com)
 <!-- ACTIVITY:END -->
 
 ### GitHub
