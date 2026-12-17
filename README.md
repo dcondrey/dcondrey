@@ -95,7 +95,7 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
-- Released in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
+- Released in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
 <!-- ACTIVITY:END -->
 
 ### GitHub
