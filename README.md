@@ -95,7 +95,7 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
-_No recent public activity._
+- Released in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
 <!-- ACTIVITY:END -->
 
 ### GitHub
