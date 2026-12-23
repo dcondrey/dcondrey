@@ -95,6 +95,7 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
+- Opened PR in [decentralized-identity/didwebvh-rs](https://github.com/decentralized-identity/didwebvh-rs)
 - Opened PR in [Azure/artifact-signing-action](https://github.com/Azure/artifact-signing-action)
 - Opened issue in [Azure/artifact-signing-action](https://github.com/Azure/artifact-signing-action)
 - Opened PR in [writerslogic/warm](https://github.com/writerslogic/warm)
