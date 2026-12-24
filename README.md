@@ -95,10 +95,11 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
-- Opened PR in [writerslogic/warm](https://github.com/writerslogic/warm)
-- Opened PR in [decentralized-identity/didwebvh-rs](https://github.com/decentralized-identity/didwebvh-rs)
-- Opened PR in [Azure/artifact-signing-action](https://github.com/Azure/artifact-signing-action)
-- Opened issue in [Azure/artifact-signing-action](https://github.com/Azure/artifact-signing-action)
+- Released in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
+- Opened PR in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
+- Released in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
+- Opened PR in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
+- Opened PR in [writerslogic/bluepencil](https://github.com/writerslogic/bluepencil)
 <!-- ACTIVITY:END -->
 
 ### GitHub
