@@ -95,11 +95,11 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
+- Opened PR in [writerslogic/warm](https://github.com/writerslogic/warm)
+- Opened PR in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 - Released in [writerslogic/warm](https://github.com/writerslogic/warm)
 - Opened PR in [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 - Opened PR in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
-- Opened issue in [deepset-ai/haystack-integrations](https://github.com/deepset-ai/haystack-integrations)
-- Opened issue in [langchain-ai/docs](https://github.com/langchain-ai/docs)
 <!-- ACTIVITY:END -->
 
 ### GitHub
