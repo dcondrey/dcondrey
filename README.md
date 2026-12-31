@@ -95,9 +95,10 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
+- Opened PR in [writerslogic/warm](https://github.com/writerslogic/warm)
+- Opened PR in [WolframInstitute/Rule30PrizeKit](https://github.com/WolframInstitute/Rule30PrizeKit)
 - Released in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
 - Opened PR in [writerslogic/narrative-lens](https://github.com/writerslogic/narrative-lens)
-- Opened PR in [WolframInstitute/Rule30PrizeKit](https://github.com/WolframInstitute/Rule30PrizeKit)
 <!-- ACTIVITY:END -->
 
 ### GitHub
