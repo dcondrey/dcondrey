@@ -98,7 +98,6 @@ _No posts found._
 - Opened PR in [writerslogic/warm](https://github.com/writerslogic/warm)
 - Released in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
 - Opened PR in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
-- Opened PR in [WolframInstitute/Rule30PrizeKit](https://github.com/WolframInstitute/Rule30PrizeKit)
 <!-- ACTIVITY:END -->
 
 ### GitHub
