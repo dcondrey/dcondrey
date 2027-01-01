@@ -95,9 +95,8 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
+- Opened PR in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
 - Opened PR in [writerslogic/warm](https://github.com/writerslogic/warm)
-- Released in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
-- Opened PR in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
 <!-- ACTIVITY:END -->
 
 ### GitHub
