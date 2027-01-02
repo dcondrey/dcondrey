@@ -95,8 +95,11 @@ _No posts found._
 ### Recent activity
 
 <!-- ACTIVITY:START -->
+- Released in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
+- Opened PR in [writerslogic/narrative-graph](https://github.com/writerslogic/narrative-graph)
+- Opened PR in [writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp)
+- Opened PR in [writerslogic/bluepencil](https://github.com/writerslogic/bluepencil)
 - Opened PR in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
-- Opened PR in [writerslogic/warm](https://github.com/writerslogic/warm)
 <!-- ACTIVITY:END -->
 
 ### GitHub
